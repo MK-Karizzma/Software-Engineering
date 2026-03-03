@@ -1,0 +1,25 @@
+SDLC:Traditional methodology used to develop,maintain, and replace information systems.
+Planning:Identify, analyze, prioritize, and arrange IS needs.
+Analysis:Study and structure system requirements.
+Design:Convert recommended solution to system specifications.
+Implementation:the information system is coded, tested, installed and supported in the organization.
+Maintenance:an information system is systematically repaired and improved.
+
+the different between software engineering and traditional programmer
+Traditional Programmer:A traditional programmer mainly focuses on
+.Writing code
+.Solving specific problems
+.Implementing assigned tasks
+.Working on a small part of a project
+
+Software Engineer:focuses on many things more than traditional programmer for example
+.Requirements analysis
+.System design
+.Writing code
+.Testing
+.Deployment
+.Maintenance
+.Working in a team
+.Project management
+
+in the end Every software engineer is a programmer But not every programmer is a software engineer.
